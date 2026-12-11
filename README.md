@@ -69,13 +69,13 @@ Desenvolvimento de um protótipo de revestimento de parede para construção civ
 - **Análise e Desenvolvimento de Sistemas (ADS)**, UNIGRANDE · EAD · em andamento
 - **Técnico em Informática** (Ensino Médio integrado), Instituto Federal da Bahia (IFBA) · concluído
 
-## GitHub
+## 📊 GitHub
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Otavio-Pimentel&layout=compact&theme=github_dark&hide_border=true" alt="Linguagens mais usadas" />
+[![Stats](https://img.shields.io/badge/Perfil-Otavio--Pimentel-181717?style=flat-square&logo=github)](https://github.com/Otavio-Pimentel)
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Otavio-Pimentel&theme=github-compact&hide_border=true&area=true" alt="Atividade no GitHub" />
+Veja meus repositórios e contribuições diretamente no [meu perfil](https://github.com/Otavio-Pimentel).
 
 </div>
 
