@@ -69,7 +69,7 @@ Desenvolvimento de um protótipo de revestimento de parede para construção civ
 - **Análise e Desenvolvimento de Sistemas (ADS)**, UNIGRANDE · EAD · em andamento
 - **Técnico em Informática** (Ensino Médio integrado), Instituto Federal da Bahia (IFBA) · concluído
 
-## 📊 GitHub
+## GitHub
 
 <div align="center">
 
